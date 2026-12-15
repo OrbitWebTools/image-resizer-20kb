@@ -1,21 +1,18 @@
 {
-  "name": "Image Resizer 20kb - SSC UPSC",
-  "short_name": "Resizer20kb",
-  "start_url": "https://orbitwebtools.github.io/image-resizer-20kb/",
+  "name": "OrbitWebTools Image Resizer 20KB",
+  "short_name": "Resizer 20KB",
+  "description": "Resize photo and signature to 10KB-20KB, 20KB, or 20KB-50KB JPG with cm and pixel presets for SSC, UPSC, IBPS, and Railway forms.",
+  "start_url": "/image-resizer-20kb/",
+  "scope": "/image-resizer-20kb/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#2563eb",
-  "orientation": "portrait",
+  "theme_color": "#0284c7",
   "icons": [
     {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "icon-512.png",
+      "src": "/image-resizer-20kb/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
