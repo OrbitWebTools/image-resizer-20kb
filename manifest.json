@@ -1,0 +1,36 @@
+{
+  "name": "OrbitWebTools Image Resizer 20KB",
+  "short_name": "Resizer 20KB",
+  "description": "Free browser-based photo & signature resizer for 10KB–20KB, 5KB–20KB, 20KB, and 20–50KB JPG with live KB slider, DPI, crop, signature cleaner & Dual-File mode.",
+  "start_url": "/image-resizer-20kb/",
+  "scope": "/image-resizer-20kb/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "/image-resizer-20kb/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Both Files 10–20KB",
+      "url": "/image-resizer-20kb/photo-size-10kb-to-20kb/"
+    },
+    {
+      "name": "SSC Photo & Sign",
+      "url": "/image-resizer-20kb/ssc-photo-resize-20kb/"
+    },
+    {
+      "name": "UPSC OTR 20KB+",
+      "url": "/image-resizer-20kb/upsc-photo-resize-20kb/"
+    },
+    {
+      "name": "Signature Cleaner",
+      "url": "/image-resizer-20kb/signature-resize-10kb-20kb-jpg/"
+    }
+  ]
+}
